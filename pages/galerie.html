@@ -45,14 +45,14 @@
                 <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                     <article class="rounded-lg border bg-slate-800 p-4 border-slate-700">
                         <div class="mb-4 flex h-32 items-center justify-center rounded-lg bg-slate-700 text-sm text-stone-300">
-                            <img class="h-32 w-125 object-cover" src="../imag/mani.jpg" alt="Image de profile de Mani">
+                            <img class="h-full w-full rounded-lg object-cover" src="../imag/mani.jpg" alt="Image de profile de Mani">
                         </div>
                         <h3 class="font text-lg font-bold">Manimékhala Nachampassak</h3>
                         <a class="mt-2 inline-block text-amber-300 underline hover:text-amber-200" href="mailto:2543018@cstjean.qc.ca">Écrire par courriel</a>
                     </article>
                     <article class="rounded-lg border bg-slate-800 p-4 border-slate-700">
                         <div class="mb-4 flex h-32 items-center justify-center rounded-lg bg-slate-700 text-sm text-stone-300">
-                            <img class="h-32 w-125 object-cover" src="../imag/" alt="Image de profile de Tristan">
+                            <img class="h-full w-full rounded-lg object-cover object-top" src="../imag/tristan.jpg" alt="Portrait de Tristan Pagé">
                         </div>
                         <h3 class="font text-lg font-bold">Tristan Pagé</h3>
                         <a class="mt-2 inline-block text-amber-300 underline hover:text-amber-200" href="mailto:2484895@cstjean.qc.ca">Écrire par courriel</a>
@@ -65,54 +65,194 @@
         </dialog>
         
         <main class="mx-auto max-w-7xl px-5 py-16 sm:px-8">
-            
             <h1 class="font text-4xl font-black">Galerie</h1>
-            
-            <section class="grid grid-flow-col md:grid-cols-3 md:grid-rows-2 grid-cols-2 grid-rows-3 gap-10 py-14 md:py-20">
-                <figure>
-                    <img src="../imag/40k-11th-edition-box-header.webp" alt="">
-                    <figcaption>
-                        <a href="">Source : Nom de l'image</a>
-                    </figcaption>
-                </figure>
-                
-                <figure>
-                    <img src="../imag/Emperor_golden_throne.jpg" alt="">
-                    <figcaption>
-                        <a href="">Source : Nom de l'image</a>
-                    </figcaption>
-                </figure>
-                
-                <figure>
-                    <img src="../imag/fall-of-cadia.avif" alt="">
-                    <figcaption>
-                        <a href="">Source : Nom de l'image</a>
-                    </figcaption>
-                </figure>
-                
-                <figure>
-                    <img src="../imag/Horus-heresy.webp" alt="">
-                    <figcaption>
-                        <a href="">Source : Nom de l'image</a>
-                    </figcaption>
-                </figure>
-                
-                <figure>
-                    <img src="../imag/images.ico" alt="">
-                    <figcaption>
-                        <a href="">Source : Nom de l'image</a>
-                    </figcaption>
-                </figure>
-                
-                <figure>
-                    <img src="../imag/war-in-heaven.webp" alt="">
-                    <figcaption>
-                        <a href="">Source : Nom de l'image</a>
-                    </figcaption>
-                </figure>
+            <p class="mt-4 max-w-3xl leading-7 text-stone-300">Images et portraits pour explorer les grandes périodes, factions et figures de Warhammer 40,000.</p>
+
+            <section class="py-12" aria-labelledby="galerie-histoire">
+                <h2 id="galerie-histoire" class="font mb-6 text-2xl font-bold text-amber-300">Repères historiques</h2>
+                <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/war-in-heaven.webp" alt="La Guerre céleste">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">La Guerre céleste</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Un conflit ancien qui a profondément marqué la galaxie.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/Horus-heresy.webp" alt="Hérésie d’Horus">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Hérésie d’Horus</h3>
+                            <p class="mt-2 leading-6 text-stone-300">La guerre civile qui a fracturé l’Imperium.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/fall-of-cadia.avif" alt="La chute de Cadia">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">La chute de Cadia</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Un monde forteresse au cœur d’une guerre décisive.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/Emperor_golden_throne.jpg" alt="L’Empereur sur le Trône d’Or">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">L’Empereur sur le Trône d’Or</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Au centre de la foi et du pouvoir impérial.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/40k-11th-edition-box-header.webp" alt="Warhammer 40,000">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Warhammer 40,000</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Une galaxie en guerre où les factions s’affrontent sans relâche.</p>
+                        </figcaption>
+                    </figure>
+                </div>
             </section>
 
-        </main>
+            <section class="py-12" aria-labelledby="galerie-imperium">
+                <h2 id="galerie-imperium" class="font mb-6 text-2xl font-bold text-amber-300">Imperium</h2>
+                <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/roboute-guilliman.jpg" alt="Roboute Guilliman">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Roboute Guilliman</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Primarque revenu pour guider l’Imperium.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/titus.jpg" alt="Capitaine Titus">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Capitaine Titus</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Un Space Marine connu pour sa ténacité.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/ursula-creed.jpg" alt="Ursula Creed">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Ursula Creed</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Commandante de la Garde impériale.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/saint-celestine-new.jpg" alt="Sainte Célestine">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Sainte Célestine</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Figure sacrée de l’Adepta Sororitas.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/belisarius-cawl.jpg" alt="Belisarius Cawl">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Belisarius Cawl</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Archmagos du Mechanicus et inventeur.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/lord-solar-leontus.webp" alt="Seigneur Solaire Leontus">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Seigneur Solaire Leontus</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Haut commandant des armées impériales.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="py-12" aria-labelledby="galerie-chaos">
+                <h2 id="galerie-chaos" class="font mb-6 text-2xl font-bold text-amber-300">Chaos</h2>
+                <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/abaddon.jpg" alt="Abaddon le Fléau">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Abaddon le Fléau</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Maître de guerre des forces du Chaos.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/angron.jpg" alt="Angron">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Angron</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Primarque démon de Khorne.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/Khorne.jpg" alt="Khorne">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Khorne</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Dieu du sang et de la guerre.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/Tzeentch.jpg" alt="Tzeentch">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Tzeentch</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Dieu du changement et de la magie.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/Nurgle.jpg" alt="Nurgle">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Nurgle</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Dieu de la déchéance et de la pestilence.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/Slaanesh.jpg" alt="Slaanesh">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Slaanesh</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Dieu de l’excès et des sensations.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="py-12" aria-labelledby="galerie-xenos">
+                <h2 id="galerie-xenos" class="font mb-6 text-2xl font-bold text-amber-300">Xenos</h2>
+                <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/ghazghkull-nouveau.jpg" alt="Ghazghkull Thraka">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Ghazghkull Thraka</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Chef ork qui rassemble les Waaagh!.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/szarekh.webp" alt="Szarekh">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Szarekh</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Le Roi silencieux des Nécrons.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/eldrad-ulthran.png" alt="Eldrad Ulthran">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Eldrad Ulthran</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Grand prophète des Aeldari.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/shadowsun.jpg" alt="Commandante Shadowsun">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Commandante Shadowsun</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Stratège de l’Empire T’au.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/swarmlord.jpg" alt="Le Maître des essaims">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Le Maître des essaims</h3>
+                            <p class="mt-2 leading-6 text-stone-300">Puissante créature de la flotte-ruche tyranide.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="overflow-hidden rounded-xl border border-slate-700 bg-slate-900">
+                        <img class="h-64 w-full bg-slate-950 object-contain p-3" src="../imag/imotekh-stormlord.jpg" alt="Imotekh le Seigneur des Tempêtes">
+                        <figcaption class="p-4">
+                            <h3 class="font text-lg font-bold text-stone-100">Imotekh le Seigneur des Tempêtes</h3>
+                            <p class="mt-2 leading-6 text-stone-300">L’un des grands seigneurs nécrons.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </section>
+</main>
     
         <footer class="border-t bg-slate-950 px-5 py-8 text-center text-sm text-stone-400 border-slate-700">
             <p>&copy;Warhammer 40,000, &copy;GAMES WORKSHOP. Créé par Manimékhala Nachampassak et Tristan Pagé</p>
